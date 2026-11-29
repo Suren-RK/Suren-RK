@@ -130,7 +130,61 @@ A personal website built with React and Vite, showcasing my work and learning jo
 
 </div>
 
-<h2 align="center">05 / ESTABLISH CONNECTION</h2>
+---
+
+<h2 align="center">05 / REPOSITORY DOCK</h2>
+
+<p align="center"><sub>SELECTED WORK · PROJECT LINKS · OPEN SOURCE</sub></p>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<p align="center"><img src="https://img.shields.io/badge/01-CORE_PROJECT-39FF14?style=flat-square&labelColor=101820" /></p>
+
+<h3 align="center">MY-AGENT</h3>
+
+<p align="center">AI software-engineering agent</p>
+
+<p align="center"><a href="https://github.com/Suren-RK/MY-AGENT">EXPLORE ↗</a></p>
+
+</td>
+<td width="33%" valign="top">
+
+<p align="center"><img src="https://img.shields.io/badge/02-WEB_PROJECT-00D9FF?style=flat-square&labelColor=101820" /></p>
+
+<h3 align="center">PORTFOLIO</h3>
+
+<p align="center">Personal website · React + Vite</p>
+
+<p align="center"><a href="https://github.com/Suren-RK/portfolio">SOURCE ↗</a></p>
+
+</td>
+<td width="33%" valign="top">
+
+<p align="center"><img src="https://img.shields.io/badge/03-COLLAB_PROJECT-A78BFA?style=flat-square&labelColor=101820" /></p>
+
+<h3 align="center">MOCK-MENTOR</h3>
+
+<p align="center">AI-powered interview practice</p>
+
+<p align="center"><a href="https://github.com/subasmk/MOCK-MENTOR">EXPLORE ↗</a></p>
+
+</td>
+</tr>
+</table>
+
+<h2 align="center">06 / CONTRIBUTION MATRIX</h2>
+
+<p align="center"><sub>CONSISTENCY OVER INTENSITY · EVERY COMMIT COUNTS</sub></p>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Suren-RK&bg_color=0D1117&color=39FF14&line=00D9FF&point=FFFFFF&area=true&hide_border=true&custom_title=SUREN%20%2F%20CONTRIBUTION%20ACTIVITY" width="100%" alt="Suren's GitHub contribution activity graph" />
+
+</div>
+
+<h2 align="center">07 / ESTABLISH CONNECTION</h2>
 
 <div align="center">
 
