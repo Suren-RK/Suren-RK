@@ -180,7 +180,13 @@ A personal website built with React and Vite, showcasing my work and learning jo
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Suren-RK&amp;bg_color=0D1117&amp;color=39FF14&amp;line=00D9FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true&amp;custom_title=SUREN%20%2F%20CONTRIBUTION%20ACTIVITY" width="100%" alt="Suren's GitHub contribution activity graph" />
+<a href="https://github.com/Suren-RK">
+  <img src="https://img.shields.io/badge/CONTRIBUTIONS-VIEW_LIVE_ON_GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=black" alt="View Suren's live GitHub contribution calendar" />
+</a>
+
+<br/><br/>
+
+<sub>My live contribution calendar is shown in GitHub's native profile section below this README.</sub>
 
 </div>
 
