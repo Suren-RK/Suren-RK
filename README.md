@@ -1,26 +1,30 @@
-<!-- Suren R | GitHub profile -->
+<!-- Suren R | Minimal luxury profile -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:39FF88,50:00BFA6,100:7C3AED" />
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111111,100:9A8B72" />
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=DM+Serif+Display&size=38&duration=3200&pause=1200&color=C9BDA8&center=true&vCenter=true&width=700&height=64&lines=Suren+Ravi;Building+with+curiosity." alt="Suren Ravi — Building with curiosity" />
+
+<p><sub>AI & DATA SCIENCE STUDENT &nbsp;·&nbsp; DEVELOPER &nbsp;·&nbsp; LIFELONG LEARNER</sub></p>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=34&duration=2800&pause=900&color=E8FFF4&center=true&vCenter=true&width=760&height=60&lines=Hey%2C+I'm+Suren.;I+turn+ideas+into+working+software.;Currently+exploring+AI+%2B+the+web." alt="Intro animation" />
+<a href="https://surenr.vercel.app">PORTFOLIO</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://github.com/Suren-RK">GITHUB</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://linkedin.com/in/Suren-Ravi">LINKEDIN</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://leetcode.com/surenravi/">LEETCODE</a>
 
-<p><strong>AI & Data Science student</strong> <code>·</code> Developer <code>·</code> Curious builder</p>
+<br/><br/>
 
-<p>
-  <a href="https://surenr.vercel.app">Portfolio ↗</a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/Suren-RK">GitHub</a>
-  &nbsp; / &nbsp;
-  <a href="https://leetcode.com/surenravi/">LeetCode</a>
-  &nbsp; / &nbsp;
-  <a href="https://linkedin.com/in/Suren-Ravi">LinkedIn</a>
-</p>
+<img src="https://img.shields.io/badge/FOCUS-LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20REFINE-242424?style=flat-square&labelColor=111111&color=9A8B72" />
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%7C%20BUILDING-10251D?style=flat-square&labelColor=10251D&color=39FF88" />
+<br/><br/>
 
 </div>
 
@@ -28,62 +32,68 @@
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="55%" valign="top">
 
-### A little about me
+### 01 &nbsp; / &nbsp; PROFILE
 
-I'm a B.Tech **Artificial Intelligence & Data Science** student who enjoys making ideas real through code.
+I'm a B.Tech student in **Artificial Intelligence & Data Science** interested in building useful software.
 
-I move between frontend development, problem-solving, and AI experiments. I care about understanding how things work—not just getting them to run.
+I enjoy moving between frontend development, problem-solving, and AI experiments. I’m drawn to the process of taking an idea, understanding the pieces, and shaping it into something that works.
 
-**Current mindset:** build small, learn fast, iterate often.
+<sub>Curiosity first. Craft always.</sub>
 
 </td>
-<td width="42%" valign="top">
+<td width="45%" valign="top">
 
-### Right now
+### 02 &nbsp; / &nbsp; CURRENTLY
 
 - Exploring AI-powered applications
 - Building with React and modern web tools
-- Practising DSA
+- Practising data structures and algorithms
 - Turning experiments into useful projects
 
 </td>
 </tr>
 </table>
 
-## The toolbox
+## 03 &nbsp; / &nbsp; TOOLKIT
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,react,tailwind,git,github,vscode&theme=dark" alt="Technologies and tools" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,react,tailwind,git,github,vscode&theme=light" alt="Technologies and tools" />
 </p>
 
-<sub>Languages · Frontend · Tools · Learning in public</sub>
+<sub>LANGUAGES &nbsp; / &nbsp; WEB &nbsp; / &nbsp; DEVELOPMENT TOOLS</sub>
 
-## Selected work
+---
+
+## 04 &nbsp; / &nbsp; SELECTED WORK
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 — MY-AGENT** <sup>AI / Developer tools</sup>
+<sub>01 — AI / DEVELOPER TOOLS</sub>
+
+### MY-AGENT
 
 An AI software-engineering agent that takes an app idea through planning, code generation, browser testing, and repair.
 
-<code>LLMs</code> <code>Agent workflow</code> <code>Browser QA</code>
+<code>LLMs</code> &nbsp; <code>Agent workflow</code> &nbsp; <code>Browser QA</code>
 
-<a href="https://github.com/Suren-RK/MY-AGENT">Explore the project ↗</a>
+[VIEW PROJECT ↗](https://github.com/Suren-RK/MY-AGENT)
 
 </td>
 <td width="50%" valign="top">
 
-**02 — Portfolio** <sup>Web / Personal</sup>
+<sub>02 — WEB / PERSONAL</sub>
 
-My personal corner of the internet—bringing together my background, projects, and learning journey.
+### Portfolio
 
-<code>React</code> <code>Vite</code> <code>Frontend</code>
+A personal space for my background, projects, and learning journey, built with React and Vite.
 
-<a href="https://surenr.vercel.app">Visit the live site ↗</a> · <a href="https://github.com/Suren-RK/portfolio">Source ↗</a>
+<code>React</code> &nbsp; <code>Vite</code> &nbsp; <code>Frontend</code>
+
+[VISIT WEBSITE ↗](https://surenr.vercel.app) &nbsp; · &nbsp; [SOURCE ↗](https://github.com/Suren-RK/portfolio)
 
 </td>
 </tr>
@@ -91,31 +101,35 @@ My personal corner of the internet—bringing together my background, projects, 
 
 ---
 
-## GitHub activity
+## 05 &nbsp; / &nbsp; GITHUB ACTIVITY
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Suren-RK&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Suren's GitHub stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Suren-RK&theme=tokyonight&hide_border=true" alt="Suren's GitHub streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Suren-RK&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=C9BDA8&text_color=E7E3DC&icon_color=9A8B72&rank_icon=github" alt="Suren's GitHub stats" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Suren-RK&hide_border=true&background=0D0D0D&ring=C9BDA8&fire=9A8B72&currStreakLabel=C9BDA8&sideLabels=E7E3DC&dates=8B8882" alt="Suren's GitHub streak" />
 
 </div>
 
-## Beyond the code
+---
 
 <div align="center">
 
-<a href="mailto:surenravi2701@gmail.com">Email</a>
+### LET'S CONNECT
+
+<a href="mailto:surenravi2701@gmail.com">EMAIL</a>
 &nbsp; · &nbsp;
-<a href="https://linkedin.com/in/Suren-Ravi">LinkedIn</a>
+<a href="https://linkedin.com/in/Suren-Ravi">LINKEDIN</a>
 &nbsp; · &nbsp;
-<a href="https://leetcode.com/surenravi/">LeetCode</a>
+<a href="https://leetcode.com/surenravi/">LEETCODE</a>
 &nbsp; · &nbsp;
-<a href="https://instagram.com/itz.surxn____">Instagram</a>
+<a href="https://instagram.com/itz.surxn____">INSTAGRAM</a>
 
 <br/><br/>
 
-<sub><code>stay curious(); ship often(); keep learning();</code></sub>
+<sub>“Make it simple. Make it meaningful.”</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:7C3AED,50:00BFA6,100:39FF88" />
+<br/><br/>
+
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:9A8B72,100:111111" />
 
 </div>
