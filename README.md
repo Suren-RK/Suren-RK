@@ -1,135 +1,102 @@
-<!-- Suren R | Minimal luxury profile -->
+<!-- Suren R | Neon profile powered by GitSkins -->
 
-<div align="center">
-
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:111111,100:9A8B72" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=DM+Serif+Display&size=38&duration=3200&pause=1200&color=C9BDA8&center=true&vCenter=true&width=700&height=64&lines=Suren+Ravi;Building+with+curiosity." alt="Suren Ravi — Building with curiosity" />
-
-<p><sub>AI & DATA SCIENCE STUDENT &nbsp;·&nbsp; DEVELOPER &nbsp;·&nbsp; LIFELONG LEARNER</sub></p>
-
-<br/>
-
-<a href="https://surenr.vercel.app">PORTFOLIO</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="https://github.com/Suren-RK">GITHUB</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="https://linkedin.com/in/Suren-Ravi">LINKEDIN</a>
-&nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="https://leetcode.com/surenravi/">LEETCODE</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20REFINE-242424?style=flat-square&labelColor=111111&color=9A8B72" />
-
-<br/><br/>
-
-</div>
-
----
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-### 01 &nbsp; / &nbsp; PROFILE
-
-I'm a B.Tech student in **Artificial Intelligence & Data Science** interested in building useful software.
-
-I enjoy moving between frontend development, problem-solving, and AI experiments. I’m drawn to the process of taking an idea, understanding the pieces, and shaping it into something that works.
-
-<sub>Curiosity first. Craft always.</sub>
-
-</td>
-<td width="45%" valign="top">
-
-### 02 &nbsp; / &nbsp; CURRENTLY
-
-- Exploring AI-powered applications
-- Building with React and modern web tools
-- Practising data structures and algorithms
-- Turning experiments into useful projects
-
-</td>
-</tr>
-</table>
-
-## 03 &nbsp; / &nbsp; TOOLKIT
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,react,tailwind,git,github,vscode&theme=light" alt="Technologies and tools" />
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:050816,35:111C3A,70:6D28D9,100:00F5D4&text=SUREN%20RAVI&fontSize=48&fontColor=EAFBFF&fontAlignY=42&desc=AI%20%26%20Data%20Science%20%7C%20Developer%20%7C%20Builder&descAlignY=65&descSize=16" alt="Suren Ravi — AI and Data Science developer" />
 </p>
 
-<sub>LANGUAGES &nbsp; / &nbsp; WEB &nbsp; / &nbsp; DEVELOPMENT TOOLS</sub>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=720&height=42&lines=%3E+Turning+ideas+into+working+software_;%3E+Building+with+AI+%26+the+web_;%3E+Learning.+Experimenting.+Shipping." alt="Animated introduction" />
+</p>
+
+<p align="center">
+  <a href="https://surenr.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-00F5D4?style=for-the-badge&logo=vercel&logoColor=050816" alt="Portfolio" /></a>
+  <a href="https://github.com/Suren-RK"><img src="https://img.shields.io/badge/GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/Suren-Ravi"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/surenravi/"><img src="https://img.shields.io/badge/LEETCODE-F59E0B?style=for-the-badge&logo=leetcode&logoColor=111827" alt="LeetCode" /></a>
+</p>
 
 ---
 
-## 04 &nbsp; / &nbsp; SELECTED WORK
+## <img src="https://img.shields.io/badge/01-ABOUT_ME-00F5D4?style=flat-square&labelColor=111C3A" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=Suren-RK&theme=neon&mode=light" />
+    <img src="https://www.gitskins.com/api/section/about?username=Suren-RK&theme=neon" alt="About Suren — neon profile card" />
+  </picture>
+</p>
+
+I'm a B.Tech **Artificial Intelligence & Data Science** student who enjoys building useful software. I explore frontend development, problem-solving, and AI-powered applications—and I like taking an idea from a rough concept to something people can actually use.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%2F%20BUILDING-0B1020?style=for-the-badge&labelColor=0B1020&color=00F5D4" />
+  <img src="https://img.shields.io/badge/INTEREST-AI%20%2B%20WEB-0B1020?style=for-the-badge&labelColor=0B1020&color=8B5CF6" />
+</p>
+
+## <img src="https://img.shields.io/badge/02-TECH_STACK-8B5CF6?style=flat-square&labelColor=111C3A" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=Suren-RK&theme=neon&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stack?username=Suren-RK&theme=neon" alt="Suren's technology stack" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,react,tailwind,git,github,vscode&theme=dark" alt="Python, Java, C, C++, JavaScript, HTML, CSS, React, Tailwind, Git, GitHub and VS Code" />
+</p>
+
+## <img src="https://img.shields.io/badge/03-FEATURED_PROJECTS-00F5D4?style=flat-square&labelColor=111C3A" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=Suren-RK&theme=neon&mode=light" />
+    <img src="https://www.gitskins.com/api/section/projects?username=Suren-RK&theme=neon" alt="Featured GitHub projects" />
+  </picture>
+</p>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-<sub>01 — AI / DEVELOPER TOOLS</sub>
-
-### MY-AGENT
-
-An AI software-engineering agent that takes an app idea through planning, code generation, browser testing, and repair.
-
-<code>LLMs</code> &nbsp; <code>Agent workflow</code> &nbsp; <code>Browser QA</code>
-
-[VIEW PROJECT ↗](https://github.com/Suren-RK/MY-AGENT)
-
-</td>
-<td width="50%" valign="top">
-
-<sub>02 — WEB / PERSONAL</sub>
-
-### Portfolio
-
-A personal space for my background, projects, and learning journey, built with React and Vite.
-
-<code>React</code> &nbsp; <code>Vite</code> &nbsp; <code>Frontend</code>
-
-[VISIT WEBSITE ↗](https://surenr.vercel.app) &nbsp; · &nbsp; [SOURCE ↗](https://github.com/Suren-RK/portfolio)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 MY-AGENT</h3>
+      An AI software-engineering agent that takes an app idea through planning, code generation, browser testing, and repair.
+      <br/><br/>
+      <a href="https://github.com/Suren-RK/MY-AGENT">OPEN REPOSITORY ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Personal Portfolio</h3>
+      My personal website, built with React and Vite, showcasing my work and learning journey.
+      <br/><br/>
+      <a href="https://surenr.vercel.app">LIVE WEBSITE ↗</a> · <a href="https://github.com/Suren-RK/portfolio">SOURCE ↗</a>
+    </td>
+  </tr>
 </table>
 
----
+## <img src="https://img.shields.io/badge/04-GITHUB_ACTIVITY-8B5CF6?style=flat-square&labelColor=111C3A" />
 
-## 05 &nbsp; / &nbsp; GITHUB ACTIVITY
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=Suren-RK&theme=neon&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stats?username=Suren-RK&theme=neon" alt="GitHub activity stats" />
+  </picture>
+</p>
 
-<div align="center">
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Suren-RK&show_icons=true&hide_border=true&bg_color=0B1020&title_color=00F5D4&text_color=E6F1FF&icon_color=8B5CF6&rank_icon=github" alt="Suren's GitHub stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Suren-RK&hide_border=true&background=0B1020&ring=00F5D4&fire=8B5CF6&currStreakLabel=00F5D4&sideLabels=E6F1FF&dates=94A3B8" alt="Suren's GitHub streak" />
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Suren-RK&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=C9BDA8&text_color=E7E3DC&icon_color=9A8B72&rank_icon=github" alt="Suren's GitHub stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Suren-RK&hide_border=true&background=0D0D0D&ring=C9BDA8&fire=9A8B72&currStreakLabel=C9BDA8&sideLabels=E7E3DC&dates=8B8882" alt="Suren's GitHub streak" />
+## <img src="https://img.shields.io/badge/05-CONNECT-00F5D4?style=flat-square&labelColor=111C3A" />
 
-</div>
+<p align="center">
+  <a href="mailto:surenravi2701@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://linkedin.com/in/Suren-Ravi"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/surenravi/"><img src="https://img.shields.io/badge/LEETCODE-111827?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="https://instagram.com/itz.surxn____"><img src="https://img.shields.io/badge/INSTAGRAM-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+</p>
 
----
-
-<div align="center">
-
-### LET'S CONNECT
-
-<a href="mailto:surenravi2701@gmail.com">EMAIL</a>
-&nbsp; · &nbsp;
-<a href="https://linkedin.com/in/Suren-Ravi">LINKEDIN</a>
-&nbsp; · &nbsp;
-<a href="https://leetcode.com/surenravi/">LEETCODE</a>
-&nbsp; · &nbsp;
-<a href="https://instagram.com/itz.surxn____">INSTAGRAM</a>
-
-<br/><br/>
-
-<sub>“Make it simple. Make it meaningful.”</sub>
-
-<br/><br/>
-
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:9A8B72,100:111111" />
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:00F5D4,45:6D28D9,100:050816" width="100%" alt="Neon gradient footer" />
+  <br/>
+  <sub><code>while (curious) { learn(); build(); repeat(); }</code></sub>
+</p>
