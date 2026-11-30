@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=25&duration=2600&pause=900&color=39FF14&center=true&vCenter=true&width=760&height=55&lines=suren%40github%3A~%24+profile.sh;Hello%2C+I'm+Suren+Ravi;AI+%26+Data+Science+%7C+Developer" alt="Terminal intro" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1100&color=39FF14&center=true&vCenter=true&width=760&height=58&lines=SUREN+RAVI;AI+%26+DATA+SCIENCE+STUDENT;DEVELOPER+%7C+BUILDER+%7C+LEARNER" alt="Suren Ravi — AI and Data Science student, developer and builder" />
 
 ```text
 ╔══════════════════════════════════════════════════════════════════════╗
