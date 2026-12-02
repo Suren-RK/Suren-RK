@@ -125,8 +125,16 @@ A personal website built with React and Vite, showcasing my work and learning jo
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Suren-RK&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&rank_icon=github" alt="Suren's GitHub stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Suren-RK&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E" alt="Suren's GitHub streak" />
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Suren-RK?label=FOLLOWERS&style=for-the-badge&color=39FF14&labelColor=0D1117" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/Suren-RK?affiliations=OWNER&label=STARS&style=for-the-badge&color=00D9FF&labelColor=0D1117" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/repos/Suren-RK?label=PUBLIC%20REPOS&style=for-the-badge&color=A78BFA&labelColor=0D1117" alt="Public repositories" />
+  <img src="https://img.shields.io/github/last-commit/Suren-RK/Suren-RK?label=PROFILE%20UPDATED&style=for-the-badge&color=39FF14&labelColor=0D1117" alt="Last profile update" />
+</p>
+<p align="center">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Suren-RK&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=00D9FF&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="Suren's GitHub streak" />
+</p>
+
 
 </div>
 
