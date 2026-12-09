@@ -2,6 +2,12 @@
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg">
+  <img alt="Suren-RK GitHub ASCII profile card" src="./dark_mode.svg" width="100%">
+</picture>
+
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1100&color=39FF14&center=true&vCenter=true&width=760&height=58&lines=SUREN+RAVI;AI+%26+DATA+SCIENCE+STUDENT;DEVELOPER+%7C+BUILDER+%7C+LEARNER" alt="Suren Ravi — AI and Data Science student, developer and builder" />
 
 ```text
