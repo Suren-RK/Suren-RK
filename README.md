@@ -8,27 +8,7 @@
   <img alt="Suren-RK GitHub ASCII profile card" src="./dark_mode.svg" width="100%">
 </picture>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1100&color=39FF14&center=true&vCenter=true&width=760&height=58&lines=SUREN+RAVI;AI+%26+DATA+SCIENCE+STUDENT;DEVELOPER+%7C+BUILDER+%7C+LEARNER" alt="Suren Ravi — AI and Data Science student, developer and builder" />
 
-```text
-╔══════════════════════════════════════════════════════════════════════╗
-║  SYSTEM: SUREN_OS                         STATUS: ONLINE ●           ║
-╠══════════════════════════════════════════════════════════════════════╣
-║                                                                      ║
-║   ███████╗██╗   ██╗██████╗ ███████╗███╗   ██╗                         ║
-║   ██╔════╝██║   ██║██╔══██╗██╔════╝████╗  ██║                         ║
-║   ███████╗██║   ██║██████╔╝█████╗  ██╔██╗ ██║                         ║
-║   ╚════██║██║   ██║██╔══██╗██╔══╝  ██║╚██╗██║                         ║
-║   ███████║╚██████╔╝██║  ██║███████╗██║ ╚████║                         ║
-║   ╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝                         ║
-║                                                                      ║
-║   USER       Suren Ravi                                              ║
-║   FIELD      Artificial Intelligence & Data Science                 ║
-║   INTERESTS  AI / Web / Problem Solving                              ║
-║   DIRECTIVE  Learn → Build → Improve                                 ║
-║                                                                      ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
 
 <a href="https://surenr.vercel.app"><img src="https://img.shields.io/badge/OPEN_PORTFOLIO-39FF14?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
 <a href="https://github.com/Suren-RK"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
