@@ -33,7 +33,7 @@
 
 ---
 
-<h2 align="center">01 / WHO AM I?</h2>
+<h2 align="center">01 // WHO AM I?</h2>
 
 <table>
 <tr>
@@ -63,7 +63,7 @@ I explore frontend development, problem-solving, and AI-powered applications. I 
 </tr>
 </table>
 
-<h2 align="center">02 / THE TOOLKIT</h2>
+<h2 align="center">02 // THE TOOLKIT</h2>
 
 <p align="center"><sub>LANGUAGES</sub></p>
 <p align="center">
@@ -80,7 +80,7 @@ I explore frontend development, problem-solving, and AI-powered applications. I 
   <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" />
 </p>
 
-<h2 align="center">03 / PROJECT ARCHIVE</h2>
+<h2 align="center">03 // PROJECT ARCHIVE</h2>
 
 <table>
 <tr>
@@ -103,7 +103,7 @@ An AI software-engineering agent that takes an app idea through planning, code g
 </td>
 <td width="50%" valign="top">
 
-<p><img src="https://img.shields.io/badge/PROJECT_02-WEB-00D9FF?style=flat-square&labelColor=101820" alt="Project 02 — Web" /></p>
+<p><img src="https://img.shields.io/badge/PROJECT_02-WEB-39FF14?style=flat-square&labelColor=101820" alt="Project 02 — Web" /></p>
 
 ### 🌐 Portfolio
 
@@ -121,18 +121,18 @@ A personal website built with React and Vite, showcasing my work and learning jo
 </tr>
 </table>
 
-<h2 align="center">04 / GITHUB TELEMETRY</h2>
+<h2 align="center">04 // GITHUB TELEMETRY</h2>
 
 <div align="center">
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Suren-RK?label=FOLLOWERS&style=for-the-badge&color=39FF14&labelColor=0D1117" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/Suren-RK?affiliations=OWNER&label=STARS&style=for-the-badge&color=00D9FF&labelColor=0D1117" alt="GitHub stars" />
-  <img src="https://img.shields.io/github/repos/Suren-RK?label=PUBLIC%20REPOS&style=for-the-badge&color=A78BFA&labelColor=0D1117" alt="Public repositories" />
+  <img src="https://img.shields.io/github/stars/Suren-RK?affiliations=OWNER&label=STARS&style=for-the-badge&color=39FF14&labelColor=0D1117" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/repos/Suren-RK?label=PUBLIC%20REPOS&style=for-the-badge&color=39FF14&labelColor=0D1117" alt="Public repositories" />
   <img src="https://img.shields.io/github/last-commit/Suren-RK/Suren-RK?label=PROFILE%20UPDATED&style=for-the-badge&color=39FF14&labelColor=0D1117" alt="Last profile update" />
 </p>
 <p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Suren-RK&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=00D9FF&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="Suren's GitHub streak" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Suren-RK&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="Suren's GitHub streak" />
 </p>
 
 
@@ -140,9 +140,9 @@ A personal website built with React and Vite, showcasing my work and learning jo
 
 ---
 
-<h2 align="center">05 / REPOSITORY DOCK</h2>
+<h2 align="center">05 // REPOSITORY DOCK</h2>
 
-<p align="center"><sub>SELECTED WORK · PROJECT LINKS · OPEN SOURCE</sub></p>
+<p align="center"><sub>SELECTED_MODULES · PROJECT_LINKS · OPEN_SOURCE</sub></p>
 
 <table>
 <tr>
@@ -159,7 +159,7 @@ A personal website built with React and Vite, showcasing my work and learning jo
 </td>
 <td width="33%" valign="top">
 
-<p align="center"><img src="https://img.shields.io/badge/02-WEB_PROJECT-00D9FF?style=flat-square&labelColor=101820" /></p>
+<p align="center"><img src="https://img.shields.io/badge/02-WEB_PROJECT-39FF14?style=flat-square&labelColor=101820" /></p>
 
 <h3 align="center">PORTFOLIO</h3>
 
@@ -170,7 +170,7 @@ A personal website built with React and Vite, showcasing my work and learning jo
 </td>
 <td width="33%" valign="top">
 
-<p align="center"><img src="https://img.shields.io/badge/03-COLLAB_PROJECT-A78BFA?style=flat-square&labelColor=101820" /></p>
+<p align="center"><img src="https://img.shields.io/badge/03-COLLAB_PROJECT-39FF14?style=flat-square&labelColor=101820" /></p>
 
 <h3 align="center">MOCK-MENTOR</h3>
 
@@ -182,9 +182,9 @@ A personal website built with React and Vite, showcasing my work and learning jo
 </tr>
 </table>
 
-<h2 align="center">06 / CONTRIBUTION MATRIX</h2>
+<h2 align="center">06 // CONTRIBUTION MATRIX</h2>
 
-<p align="center"><sub>CONSISTENCY OVER INTENSITY · EVERY COMMIT COUNTS</sub></p>
+<p align="center"><sub>ACTIVITY_LOG · CONSISTENCY OVER INTENSITY · EVERY COMMIT COUNTS</sub></p>
 
 <div align="center">
 
@@ -198,7 +198,7 @@ A personal website built with React and Vite, showcasing my work and learning jo
 
 </div>
 
-<h2 align="center">07 / ESTABLISH CONNECTION</h2>
+<h2 align="center">07 // ESTABLISH CONNECTION</h2>
 
 <div align="center">
 
